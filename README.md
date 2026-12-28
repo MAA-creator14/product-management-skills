@@ -5,12 +5,12 @@ Claude skills for everyday product management work. They turn rough input into d
 | Skill | Give it | Get back | Status |
 |---|---|---|---|
 | [decision-log](skills/decision-log) | Transcripts or notes from Granola, Gemini or similar | A shared log of what was decided, by whom, why, the alternatives and the trade-offs | **Available** |
+| [leadership-update](skills/leadership-update) | Your goals, metrics and notes | A short update for your manager or CPO on progress, gaps and what you need | **Available** |
 | prd-generator | Rough notes or a problem statement | A 1-2 page PRD | Coming soon |
 | quarterly-okr-outline | Strategy, last quarter's results, constraints | Draft OKRs, with weak key results challenged | Coming soon |
 | prioritisation-referee | A backlog with rough estimates | A RICE ranking and the estimates that could change it | Coming soon |
 | business-case-builder | Adoption, price and cost inputs | Scenarios, payback and break-even adoption | Coming soon |
 | interview-synthesiser | Interview transcripts or notes | Themes backed by exact quotes | Coming soon |
-| weekly-cpo-update | The week's metrics and notes | A one-page, metrics-first update | Coming soon |
 | prd-to-jira | A PRD | Epics and stories with acceptance criteria | Coming soon |
 
 ## Decision log
@@ -31,11 +31,29 @@ Things to ask:
 
 It can publish to Confluence if you have that connection, but only after you approve the entries. Otherwise you get text to paste.
 
-### Tell it how your team works (optional)
+## Leadership update
+
+You shipped three things this month. Your CPO reads your update and replies: "Great, but are we going to hit the number?"
+
+This skill builds your update around that question. For each goal it covers where you are, what changed, the gap, what you're doing about it and what you need. It works for one product, or for several products and markets.
+
+Read the [worked example](skills/leadership-update/references/example.md) to see the same difficult month written for a manager and for a CPO.
+
+Things to ask:
+
+- "Write my weekly update for my manager from these notes."
+- "Turn my last four weekly updates into one for my CPO."
+- "Write a portfolio update across my three markets."
+
+## Tell the skills how your team works (optional)
 
 Create a file called `pm-context.md` in `~/.claude/` or your working folder, and answer these:
 
 ```markdown
+- My goals, with targets and where we should be by when:
+- Which goals are product goals, and which are market goals:
+- The early signals for each goal, and why they matter:
+- Who reads my updates, how often, and what they usually ask:
 - Where the decision log lives:
 - Who can see it:
 - Who can decide what, and which decisions need an approver:
