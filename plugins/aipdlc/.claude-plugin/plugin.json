@@ -1,0 +1,8 @@
+{
+  "name": "aipdlc",
+  "version": "2.0.0",
+  "description": "AI product development lifecycle for PMs who build: nine stages, human approval gates recorded by hooks, and a check that blocks shipping unverified work.",
+  "author": { "name": "Marc Abraham" },
+  "license": "MIT",
+  "keywords": ["product-management", "human-in-the-loop", "governance", "prd", "prototyping"]
+}

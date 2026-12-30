@@ -1,0 +1,12 @@
+{
+  "name": "product-management-skills",
+  "description": "Claude skills and plugins for everyday product management work.",
+  "owner": { "name": "Marc Abraham" },
+  "plugins": [
+    {
+      "name": "aipdlc",
+      "source": "./plugins/aipdlc",
+      "description": "AI product development lifecycle with human approval gates, for PMs who build."
+    }
+  ]
+}

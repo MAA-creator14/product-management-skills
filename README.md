@@ -45,6 +45,17 @@ Things to ask:
 - "Turn my last four weekly updates into one for my CPO."
 - "Write a portfolio update across my three markets."
 
+## AI PDLC (plugin, early version)
+
+Takes a feature from research to measured results, with your approval at each gate. It's a plugin because it includes automatic checks as well as skills, so copying the `skills/` folder won't install it. In Claude Code:
+
+```
+/plugin marketplace add MAA-creator14/product-management-skills
+/plugin install aipdlc@product-management-skills
+```
+
+So far it has only been tested in the Claude Code terminal, and not yet on a full real project. [Read more](plugins/aipdlc).
+
 ## Tell the skills how your team works (optional)
 
 Create a file called `pm-context.md` in `~/.claude/` or your working folder, and answer these:
