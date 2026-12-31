@@ -6,7 +6,7 @@ Claude skills for everyday product management work. They turn rough input into d
 |---|---|---|---|
 | [decision-log](skills/decision-log) | Transcripts or notes from Granola, Gemini or similar | A shared log of what was decided, by whom, why, the alternatives and the trade-offs | **Available** |
 | [leadership-update](skills/leadership-update) | Your goals, metrics and notes | A short update for your manager or CPO on progress, gaps and what you need | **Available** |
-| prd-generator | Rough notes or a problem statement | A 1-2 page PRD | Coming soon |
+| [prd-generator](skills/prd-generator) | A rough outline, or what you learned in discovery | A PRD with a story map, or a one-page discovery brief if it's too early | **Available** |
 | quarterly-okr-outline | Strategy, last quarter's results, constraints | Draft OKRs, with weak key results challenged | Coming soon |
 | prioritisation-referee | A backlog with rough estimates | A RICE ranking and the estimates that could change it | Coming soon |
 | business-case-builder | Adoption, price and cost inputs | Scenarios, payback and break-even adoption | Coming soon |
@@ -44,6 +44,25 @@ Things to ask:
 - "Write my weekly update for my manager from these notes."
 - "Turn my last four weekly updates into one for my CPO."
 - "Write a portfolio update across my three markets."
+
+## PRD generator
+
+You have half a page of notes, a keen stakeholder and a launch date. What you don't have is any idea why customers have the problem.
+
+This skill checks your evidence before it writes anything. If you know enough, you get a PRD in two parts: "Should we do this?", then "How will we build and launch it?", with a story map to split the work into releases. If you don't, you get a one-page plan for what to find out first.
+
+See one idea go from [rough outline to discovery brief](skills/prd-generator/references/example-discovery.md), then to a [finished PRD](skills/prd-generator/references/example-prd.md).
+
+Things to ask:
+
+- "Turn this rough outline into a PRD."
+- "Here's what we learned in discovery. Is it ready for a PRD?"
+- "Part 1 is approved. Write Part 2."
+- "Review my PRD. What would engineering push back on?"
+
+Story mapping comes from Jeff Patton.
+
+**Using the AI PDLC plugin below?** It has its own `spec` skill. Use that if you're building with Claude Code, and this one if you need to win agreement from other people first. A PRD from this skill has the sections the plugin's spec check looks for.
 
 ## AI PDLC (plugin, early version)
 
